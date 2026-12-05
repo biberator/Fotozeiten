@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Fotozeiten//Wetterwarnung Westerhever//
 BEGIN:VEVENT
 SUMMARY:⚠️ Wetterwarnung Westerhever
-DTSTART;TZID=Europe/Berlin:20261204T063958
-DTEND;TZID=Europe/Berlin:20261204T073958
-DTSTAMP:20261204T053958Z
-UID:wetterwarnung-20261204@fotozeiten
-DESCRIPTION:fog: There is a risk of fog (level 1 of 1).\nVisibility: < 150
-  m | icy surfaces: There is a slight risk of icy surfaces (level 1 of 4). 
- | frost: There is a risk of frost (level 1 of 2).\nMinimum temperature: 0 
- - -3 °C
+DTSTART;TZID=Europe/Berlin:20261205T145606
+DTEND;TZID=Europe/Berlin:20261205T155606
+DTSTAMP:20261205T135606Z
+UID:wetterwarnung-20261205@fotozeiten
+DESCRIPTION:frost: There is a risk of frost (level 1 of 2).\nMinimum tempe
+ rature: > -1 °C | icy surfaces: There is a slight risk of icy surfaces (l
+ evel 1 of 4). | frost: There is a risk of frost (level 1 of 2).\nMinimum t
+ emperature: -1 - -3 °C
 LOCATION:Westerhever\, Deutschland
 END:VEVENT
 END:VCALENDAR
