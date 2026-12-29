@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//Fotozeiten//Wetterwarnung Westerhever//
 BEGIN:VEVENT
 SUMMARY:⚠️ Wetterwarnung Westerhever
-DTSTART;TZID=Europe/Berlin:20261228T144831
-DTEND;TZID=Europe/Berlin:20261228T154831
-DTSTAMP:20261228T134831Z
-UID:wetterwarnung-20261228@fotozeiten
+DTSTART;TZID=Europe/Berlin:20261229T141309
+DTEND;TZID=Europe/Berlin:20261229T151309
+DTSTAMP:20261229T131309Z
+UID:wetterwarnung-20261229@fotozeiten
 DESCRIPTION:gale-force gusts: There is a risk of gale-force gusts (level 2
-  of 4).\nMax. gusts: ~ 65 km/h\; Wind direction: north-west\; Increased gu
- sts: near showers and in exposed locations ~ 80 km/h
+  of 4).\nMax. gusts: ~ 65 km/h\; Wind direction: north-west then south-wes
+ t
 LOCATION:Westerhever\, Deutschland
 END:VEVENT
 END:VCALENDAR
