@@ -3,14 +3,13 @@ VERSION:2.0
 PRODID:-//Fotozeiten//Wetterwarnung Westerhever//
 BEGIN:VEVENT
 SUMMARY:⚠️ Wetterwarnung Westerhever
-DTSTART;TZID=Europe/Berlin:20270101T141918
-DTEND;TZID=Europe/Berlin:20270101T151918
-DTSTAMP:20270101T131918Z
-UID:wetterwarnung-20270101@fotozeiten
-DESCRIPTION:wind gusts: There is a risk of wind gusts (level 1 of 4).\nMax
- . gusts: ~ 55 km/h\; Wind direction: south-west then south | icy surfaces:
-  There is a risk of icy surfaces (level 1 of 4). | frost: There is a risk 
- of frost (level 1 of 2).\nMinimum temperature: 0 - -2 °C
+DTSTART;TZID=Europe/Berlin:20270102T125135
+DTEND;TZID=Europe/Berlin:20270102T135135
+DTSTAMP:20270102T115135Z
+UID:wetterwarnung-20270102@fotozeiten
+DESCRIPTION:frost: There is a risk of frost (level 1 of 2).\nMinimum tempe
+ rature: 0 - -2 °C | icy surfaces: There is a slight risk of icy surfaces 
+ (level 1 of 4).
 LOCATION:Westerhever\, Deutschland
 END:VEVENT
 END:VCALENDAR
